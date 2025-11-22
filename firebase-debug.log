@@ -1,0 +1,120 @@
+[debug] [2025-02-07T14:32:56.018Z] ----------------------------------------------------------------------
+[debug] [2025-02-07T14:32:56.019Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\NOSTRESS\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start
+[debug] [2025-02-07T14:32:56.020Z] CLI Version:   13.29.3
+[debug] [2025-02-07T14:32:56.020Z] Platform:      win32
+[debug] [2025-02-07T14:32:56.020Z] Node Version:  v18.17.1
+[debug] [2025-02-07T14:32:56.021Z] Time:          Fri Feb 07 2025 09:32:56 GMT-0500 (heure normale de l’Est nord-américain)
+[debug] [2025-02-07T14:32:56.021Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-02-07T14:32:56.183Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-02-07T14:32:56.183Z] > authorizing via signed-in user (ludotoro02@gmail.com)
+[debug] [2025-02-07T14:32:56.259Z] openjdk version "21.0.6" 2025-01-21 LTS
+
+[debug] [2025-02-07T14:32:56.259Z] OpenJDK Runtime Environment Temurin-21.0.6+7 (build 21.0.6+7-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.6+7 (build 21.0.6+7-LTS, mixed mode, sharing)
+
+[debug] [2025-02-07T14:32:56.273Z] Parsed Java major version: 21
+[info] i  emulators: Starting emulators: database {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: database"}}
+[debug] [2025-02-07T14:32:56.283Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-02-07T14:32:56.283Z] [database] Database Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-02-07T14:32:56.283Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"database":[{"address":"127.0.0.1","family":"IPv4","port":9000}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2025-02-07T14:32:56.287Z] [hub] writing locator at C:\Users\NOSTRESS\AppData\Local\Temp\hub-teststage-26956.json
+[debug] [2025-02-07T14:32:56.291Z] Checked if tokens are valid: true, expires at: 1738941386659
+[debug] [2025-02-07T14:32:56.292Z] Checked if tokens are valid: true, expires at: 1738941386659
+[debug] [2025-02-07T14:32:56.293Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/teststage-26956 [none]
+[debug] [2025-02-07T14:32:56.790Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/teststage-26956 200
+[debug] [2025-02-07T14:32:56.790Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/teststage-26956 {"projectId":"teststage-26956","projectNumber":"210784692533","displayName":"testStage","name":"projects/teststage-26956","resources":{"hostingSite":"teststage-26956","realtimeDatabaseInstance":"teststage-26956-default-rtdb"},"state":"ACTIVE","etag":"1_6676370e-184f-4111-82ba-e455cb3c617c"}
+[debug] [2025-02-07T14:32:56.791Z] database rules config:  []
+[warn] !  database: Did not find a Realtime Database rules file specified in a firebase.json config file. The emulator will default to allowing all reads and writes. Learn more about this option: https://firebase.google.com/docs/emulator-suite/install_and_configure#security_rules_configuration. {"metadata":{"emulator":{"name":"database"},"message":"Did not find a Realtime Database rules file specified in a firebase.json config file. The emulator will default to allowing all reads and writes. Learn more about this option: https://firebase.google.com/docs/emulator-suite/install_and_configure#security_rules_configuration."}}
+[debug] [2025-02-07T14:32:56.792Z] Ignoring unsupported arg: projectId {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: projectId"}}
+[debug] [2025-02-07T14:32:56.792Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-02-07T14:32:56.792Z] Ignoring unsupported arg: rules {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: rules"}}
+[debug] [2025-02-07T14:32:56.792Z] Starting Database Emulator with command {"binary":"java","args":["-Duser.language=en","-jar","C:\\Users\\NOSTRESS\\.cache\\firebase\\emulators\\firebase-database-emulator-v4.11.2.jar","--host","127.0.0.1","--port",9000,"--single_project_mode","Warning"],"optionalArgs":["port","host","functions_emulator_port","functions_emulator_host","single_project_mode"],"joinArgs":false,"shell":false,"port":9000} {"metadata":{"emulator":{"name":"database"},"message":"Starting Database Emulator with command {\"binary\":\"java\",\"args\":[\"-Duser.language=en\",\"-jar\",\"C:\\\\Users\\\\NOSTRESS\\\\.cache\\\\firebase\\\\emulators\\\\firebase-database-emulator-v4.11.2.jar\",\"--host\",\"127.0.0.1\",\"--port\",9000,\"--single_project_mode\",\"Warning\"],\"optionalArgs\":[\"port\",\"host\",\"functions_emulator_port\",\"functions_emulator_host\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":9000}"}}
+[info] i  database: Database Emulator logging to database-debug.log {"metadata":{"emulator":{"name":"database"},"message":"Database Emulator logging to \u001b[1mdatabase-debug.log\u001b[22m"}}
+[debug] [2025-02-07T14:32:57.842Z] 09:32:57.841 [NamespaceSystem-akka.actor.default-dispatcher-5] INFO akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+ {"metadata":{"emulator":{"name":"database"},"message":"09:32:57.841 [NamespaceSystem-akka.actor.default-dispatcher-5] INFO akka.event.slf4j.Slf4jLogger - Slf4jLogger started\r\n"}}
+[debug] [2025-02-07T14:32:58.003Z] 09:32:58.002 [main] INFO com.firebase.server.forge.App$ - Listening at 127.0.0.1:9000
+ {"metadata":{"emulator":{"name":"database"},"message":"09:32:58.002 [main] INFO com.firebase.server.forge.App$ - Listening at 127.0.0.1:9000\r\n"}}
+[debug] [2025-02-07T14:32:58.095Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: connect ECONNREFUSED ::1:40001. If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌──────────┬────────────────┬────────────────────────────────┐
+│ Emulator │ Host:Port      │ View in Emulator UI            │
+├──────────┼────────────────┼────────────────────────────────┤
+│ Database │ 127.0.0.1:9000 │ http://127.0.0.1:4000/database │
+└──────────┴────────────────┴────────────────────────────────┘
+  Emulator Hub running at 127.0.0.1:4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[debug] [2025-02-07T14:33:04.208Z] 09:33:04.208 [NamespaceSystem-akka.actor.default-dispatcher-5] INFO com.firebase.core.namespace.NamespaceActor - teststage-26956 successfully activated FBKV (SurveyIdle(0)) wait: 194ms, init: 0ms
+ {"metadata":{"emulator":{"name":"database"},"message":"09:33:04.208 [NamespaceSystem-akka.actor.default-dispatcher-5] INFO com.firebase.core.namespace.NamespaceActor - teststage-26956 successfully activated FBKV (SurveyIdle(0)) wait: 194ms, init: 0ms\r\n"}}
+[debug] [2025-02-10T14:03:55.160Z] ----------------------------------------------------------------------
+[debug] [2025-02-10T14:03:55.161Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\NOSTRESS\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start
+[debug] [2025-02-10T14:03:55.162Z] CLI Version:   13.29.3
+[debug] [2025-02-10T14:03:55.162Z] Platform:      win32
+[debug] [2025-02-10T14:03:55.162Z] Node Version:  v18.17.1
+[debug] [2025-02-10T14:03:55.163Z] Time:          Mon Feb 10 2025 09:03:55 GMT-0500 (heure normale de l’Est nord-américain)
+[debug] [2025-02-10T14:03:55.163Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-02-10T14:03:55.167Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2025-02-10T14:03:55.366Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-02-10T14:03:55.366Z] > authorizing via signed-in user (ludotoro02@gmail.com)
+[debug] [2025-02-10T14:03:55.571Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2025-02-10T14:03:55.571Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[debug] [2025-02-10T14:03:55.612Z] openjdk version "21.0.6" 2025-01-21 LTS
+OpenJDK Runtime Environment Temurin-21.0.6+7 (build 21.0.6+7-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.6+7 (build 21.0.6+7-LTS, mixed mode, sharing)
+
+[debug] [2025-02-10T14:03:55.656Z] Parsed Java major version: 21
+[info] i  emulators: Starting emulators: database {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: database"}}
+[debug] [2025-02-10T14:03:55.665Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-02-10T14:03:55.665Z] [database] Database Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-02-10T14:03:55.665Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"database":[{"address":"127.0.0.1","family":"IPv4","port":9000}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[warn] !  emulators: It seems that you are running multiple instances of the emulator suite for project teststage-26956. This may result in unexpected behavior. 
+[debug] [2025-02-10T14:03:55.669Z] [hub] writing locator at C:\Users\NOSTRESS\AppData\Local\Temp\hub-teststage-26956.json
+[debug] [2025-02-10T14:03:55.673Z] Checked if tokens are valid: false, expires at: 1738941386659
+[debug] [2025-02-10T14:03:55.673Z] Checked if tokens are valid: false, expires at: 1738941386659
+[debug] [2025-02-10T14:03:55.673Z] > refreshing access token with scopes: []
+[debug] [2025-02-10T14:03:55.674Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-02-10T14:03:55.674Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-02-10T14:03:55.916Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-02-10T14:03:55.916Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-02-10T14:03:55.925Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/teststage-26956 [none]
+[debug] [2025-02-10T14:03:56.421Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/teststage-26956 200
+[debug] [2025-02-10T14:03:56.421Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/teststage-26956 {"projectId":"teststage-26956","projectNumber":"210784692533","displayName":"testStage","name":"projects/teststage-26956","resources":{"hostingSite":"teststage-26956","realtimeDatabaseInstance":"teststage-26956-default-rtdb"},"state":"ACTIVE","etag":"1_6676370e-184f-4111-82ba-e455cb3c617c"}
+[debug] [2025-02-10T14:03:56.421Z] database rules config:  []
+[warn] !  database: Did not find a Realtime Database rules file specified in a firebase.json config file. The emulator will default to allowing all reads and writes. Learn more about this option: https://firebase.google.com/docs/emulator-suite/install_and_configure#security_rules_configuration. {"metadata":{"emulator":{"name":"database"},"message":"Did not find a Realtime Database rules file specified in a firebase.json config file. The emulator will default to allowing all reads and writes. Learn more about this option: https://firebase.google.com/docs/emulator-suite/install_and_configure#security_rules_configuration."}}
+[debug] [2025-02-10T14:03:56.423Z] Ignoring unsupported arg: projectId {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: projectId"}}
+[debug] [2025-02-10T14:03:56.423Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-02-10T14:03:56.423Z] Ignoring unsupported arg: rules {"metadata":{"emulator":{"name":"database"},"message":"Ignoring unsupported arg: rules"}}
+[debug] [2025-02-10T14:03:56.423Z] Starting Database Emulator with command {"binary":"java","args":["-Duser.language=en","-jar","C:\\Users\\NOSTRESS\\.cache\\firebase\\emulators\\firebase-database-emulator-v4.11.2.jar","--host","127.0.0.1","--port",9000,"--single_project_mode","Warning"],"optionalArgs":["port","host","functions_emulator_port","functions_emulator_host","single_project_mode"],"joinArgs":false,"shell":false,"port":9000} {"metadata":{"emulator":{"name":"database"},"message":"Starting Database Emulator with command {\"binary\":\"java\",\"args\":[\"-Duser.language=en\",\"-jar\",\"C:\\\\Users\\\\NOSTRESS\\\\.cache\\\\firebase\\\\emulators\\\\firebase-database-emulator-v4.11.2.jar\",\"--host\",\"127.0.0.1\",\"--port\",9000,\"--single_project_mode\",\"Warning\"],\"optionalArgs\":[\"port\",\"host\",\"functions_emulator_port\",\"functions_emulator_host\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":9000}"}}
+[info] i  database: Database Emulator logging to database-debug.log {"metadata":{"emulator":{"name":"database"},"message":"Database Emulator logging to \u001b[1mdatabase-debug.log\u001b[22m"}}
+[debug] [2025-02-10T14:03:57.739Z] 09:03:57.737 [NamespaceSystem-akka.actor.default-dispatcher-5] INFO akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+ {"metadata":{"emulator":{"name":"database"},"message":"09:03:57.737 [NamespaceSystem-akka.actor.default-dispatcher-5] INFO akka.event.slf4j.Slf4jLogger - Slf4jLogger started\r\n"}}
+[debug] [2025-02-10T14:03:57.919Z] 09:03:57.919 [main] INFO com.firebase.server.forge.App$ - Listening at 127.0.0.1:9000
+ {"metadata":{"emulator":{"name":"database"},"message":"09:03:57.919 [main] INFO com.firebase.server.forge.App$ - Listening at 127.0.0.1:9000\r\n"}}
+[debug] [2025-02-10T14:03:58.063Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: connect ECONNREFUSED ::1:40001. If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌──────────┬────────────────┬────────────────────────────────┐
+│ Emulator │ Host:Port      │ View in Emulator UI            │
+├──────────┼────────────────┼────────────────────────────────┤
+│ Database │ 127.0.0.1:9000 │ http://127.0.0.1:4000/database │
+└──────────┴────────────────┴────────────────────────────────┘
+  Emulator Hub running at 127.0.0.1:4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[debug] [2025-02-10T14:04:06.390Z] 09:04:06.389 [NamespaceSystem-akka.actor.default-dispatcher-8] INFO com.firebase.core.namespace.NamespaceActor - teststage-26956 successfully activated FBKV (SurveyIdle(0)) wait: 433ms, init: 0ms
+ {"metadata":{"emulator":{"name":"database"},"message":"09:04:06.389 [NamespaceSystem-akka.actor.default-dispatcher-8] INFO com.firebase.core.namespace.NamespaceActor - teststage-26956 successfully activated FBKV (SurveyIdle(0)) wait: 433ms, init: 0ms\r\n"}}
